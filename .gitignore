@@ -1,0 +1,12 @@
+# Credenciales y configuracion local (aparecen desde S9; el repositorio es publico)
+src/config/conexion.php
+dev/adminer.php
+.env
+
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Bitacoras y temporales
+*.log
