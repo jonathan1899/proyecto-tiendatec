@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "nombre": "Mouse inalambrico",
+        "categoria": "Perifericos",
+        "precio": 299.00,
+        "descripcion": "Mouse inalambrico con sensor optico y bateria de larga duracion.",
+        "stock": 25
+    },
+    {
+        "id": 2,
+        "nombre": "Teclado mecanico",
+        "categoria": "Perifericos",
+        "precio": 899.00,
+        "descripcion": "Teclado mecanico con switches de alta calidad y retroiluminacion.",
+        "stock": 12
+    }
+]
